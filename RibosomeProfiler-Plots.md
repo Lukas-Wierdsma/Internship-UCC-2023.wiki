@@ -1,2 +1,2 @@
 Start date: 27/04
-After being introduced to the subject matter, the first task was creating plots that could be used in the [RibosomeProfiler](https://github.com/JackCurragh/RibosomeProfiler) tool with the goal of having output similar to FastQC.
+After being introduced to the subject matter, the first task was creating plots that could be used in the [RibosomeProfiler](https://github.com/JackCurragh/RibosomeProfiler) tool with the goal of having output similar to FastQC. The plots were generated using [plotly](https://plotly.com/python/).
