@@ -1,1 +1,3 @@
-Welcome to the Internship-UCC-2023 wiki!
+Welcome to the Internship-UCC-2023 wiki! Here I will keep a journal of my tasks:
+* [Introduction to RiboSeq](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Introduction-to-RiboSeq)
+* [RibosomeProfiler Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RibosomeProfiler-plots)
