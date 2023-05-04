@@ -4,3 +4,4 @@ A list of the modules/plots I wrote:
 * Read Length Distribution (27/04)
 * Ligation Bias Distribution (28/04)
 * Nucleotide Composition (02/05)
+* Triplet Periodicity (03/05)
