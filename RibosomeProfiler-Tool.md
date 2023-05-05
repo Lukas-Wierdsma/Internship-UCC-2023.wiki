@@ -1,3 +1,6 @@
-To create a tool, a script needs to be made that can parse a command and handle the input and output to all the different functions.
+Creation of a tool...
 
+* Started work on RibosomeProfiler (27/04)
+  * Started work on plots (27/04)
+  * Started work on (HTML) report (28/04)
 * Familiarizing with \_main\_ and fixing broken references (05/05)
