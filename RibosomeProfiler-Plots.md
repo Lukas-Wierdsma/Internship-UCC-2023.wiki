@@ -5,3 +5,4 @@ A list of the modules/plots I wrote:
 * Ligation Bias Distribution (28/04)
 * Nucleotide Composition (02/05)
 * Triplet Periodicity (03/05)
+* Updated Triplet Periodicy with global and individual scoring (05/05)
