@@ -4,4 +4,4 @@ The goal of the tool, as discussed in [RibosomeProfiler Plots](https://github.co
 * Changed draft to function (03/05)
 * Added option for pdf conversion (04/05)
 * Fully functional report from command line tool (04/05)
-* Added support for RibosomeProfiler logo(s)
+* Added support for RibosomeProfiler logo(s) (05/05)
