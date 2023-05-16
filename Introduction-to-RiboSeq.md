@@ -11,4 +11,4 @@ Tools:
 * [ORFikQC](https://github.com/Roleren/ORFik) with [reference](https://doi.org/10.1186/s12859-021-04254-w)
 * [ribosomeProfilingQC](https://rdrr.io/bioc/ribosomeProfilingQC/) with [reference](https://doi.org/10.18129/B9.bioc.ribosomeProfilingQC)
 
-Next: [Developing the Ribosome Profiler tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RibosomeProfiler-Tool)
+Next: [Developing the RiboMetrics tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetrics-Tool)
