@@ -9,4 +9,6 @@ As the goal is to run a command line too and not just one script, I changed the 
 * Added option for pdf conversion (04/05)  
 The option to convert the HTML report to pdf was added with [xhtml2pdf](https://pypi.org/project/xhtml2pdf/). To achieve this, the html template had to be changed to be able to adapt to the output format, such as replacing the interactive plots (powered by JavaScript) with static images encoded in base64 and removing the navigation sidebar.
 * Added support for RibosomeProfiler logo(s) (05/05)  
+* General improvements and options
+
 Added a temporary logo with code that allows for quick swapping images.
