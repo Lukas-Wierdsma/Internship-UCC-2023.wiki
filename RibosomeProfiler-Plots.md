@@ -14,4 +14,18 @@ To have a better overview, and set a step towards eventual automated QC-checks, 
 * Updated Triplet Periodicity with options to hide scoring and more (08/05)  
 Giving the user options of hiding the individual scores or all scores. Will also implement a treshold for individual scoring so that read lengths with a low number of reads have hidden scores by default.
 * Created modules for mRNA distribution plot (08/05)  
-The first step of the plot required the combination of the read data (.bam) and the annotation data (.gff). The result is a merged dataframe where a function is applied that compares the A-site to the cds start/stop and assigns the mRNA category (5' lead, start/stop codon, CDS, 3' trailer).
+The first step of the plot required the combination of the read data (.bam) and the annotation data (.gff). The result is a merged dataframe where a function is applied that compares the A-site to the CDS start/stop and assigns the mRNA category (5' lead, start/stop codon, CDS, 3' trailer).
+* Created plot and updated modules for mRNA distribution plot (09/05)  
+Created a stacked bar plot and a line graph showcasing the different mRNA categories over read lengths. This can be used to see where in the transcript most of the reads fall. In good Ribo-seq data, the majority falls in CDS with some in the five leader and less in the three trailer. A number of reads should also align with the start/stop codon.  
+* Metagene profile plot (10/05)  
+I created a draft on the day before and finished it the the following the day. This plot show the proportion of reads depending on their distance to a point of interest, namely the start or stop codon. In good Ribo-seq data, this should lead up to the start codon and then show triplet periodicity.  
+* Nucleotide Distribution plot (10/05)  
+A plot very similar to the nucleotide composition plot but in stacked bars opposed to a line chart.  
+* Logoplot implementation (11/05)  
+Implemented a logoplot with WebLogo. This is a plot that shows the entropy of a set of sequences. With random sequences, this plots is nearly barren, but in cases where a nucleotide keeps appearing on the same spot, the letter will be visible with the height showing how often. This implementation required the use of subprocesses (command line interactions through Python) and temporary files using tempfile.  
+* Metagene heatmap (11/05)  
+A plot similar to the metagene profile but containing added information for the read length. The colour scale shows the amount of reads.  
+* Metagene gridplot (15/05)  
+Added option that allows for showing both the distance from start and stop codon in a grid plot for the metagene plots. Gives an easier overview without having to create 2 reports.  
+* Ligation bias rework (16/05)  
+Added an extra step to the ligation bias so that it also calculates the global nucleotide groups and looks at the difference between the expected proportion and the observed proportion.  
