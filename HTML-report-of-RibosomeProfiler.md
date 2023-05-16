@@ -11,4 +11,4 @@ The option to convert the HTML report to pdf was added with [xhtml2pdf](https://
 * Added support for RibosomeProfiler logo(s) (05/05)  
 Added a temporary logo with code that allows for quick swapping images.  
 * General improvements to report, pdf report and json output (12/05)  
-Improved image sizing for HTML and PDF and created option for JSON output. This needed some extra tuning later as some of the results in the JSON output were too big, taking up way too much space (121MB). By removing this overabundance of data, the total file size got reduced to much around 50KB.  
+Improved image sizing for HTML and PDF, added favicon to HTML, and created option for JSON output. This needed some extra tuning later as some of the results in the JSON output were too big, taking up way too much space (121MB). By removing this overabundance of data, the total file size got reduced to much around 50KB.  
