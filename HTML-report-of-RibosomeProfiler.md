@@ -9,6 +9,6 @@ As the goal is to run a command line too and not just one script, I changed the 
 * Added option for pdf conversion (04/05)  
 The option to convert the HTML report to pdf was added with [xhtml2pdf](https://pypi.org/project/xhtml2pdf/). To achieve this, the html template had to be changed to be able to adapt to the output format, such as replacing the interactive plots (powered by JavaScript) with static images encoded in base64 and removing the navigation sidebar.
 * Added support for RibosomeProfiler logo(s) (05/05)  
-* General improvements and options
-
-Added a temporary logo with code that allows for quick swapping images.
+Added a temporary logo with code that allows for quick swapping images.  
+* General improvements to report, pdf report and json output (12/05)  
+Improved image sizing for HTML and PDF and created option for JSON output. This needed some extra tuning later as some of the results in the JSON output were too big, taking up way too much space (121MB). By removing this overabundance of data, the total file size got reduced to much around 50KB.  
