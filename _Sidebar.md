@@ -1,6 +1,6 @@
 * [Introduction to RiboSeq](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Introduction-to-RiboSeq)
-* [RibosomeProfiler Tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RibosomeProfiler-Tool)
-  * [RibosomeProfiler Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RibosomeProfiler-plots)
-  * [HTML report of RibosomeProfiler](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/HTML-report-of-RibosomeProfiler)
-  * ...
+* [RiboMetrics Tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetrics-Tool)
+  * [RiboMetricsPlots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetrics-plots)
+  * [HTML report of RiboMetrics](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/HTML-report-of-RiboMetrics)
+  * [Code tests](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Code-tests)
 * [Personal Development](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Personal-Development)
