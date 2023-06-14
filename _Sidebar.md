@@ -1,6 +1,6 @@
 * [Introduction to RiboSeq](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Introduction-to-RiboSeq)
-* [RiboMetrics Tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetrics-Tool)
-  * [RiboMetrics Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetrics-Plots)
+* [RiboMetric Tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Tool)
+  * [RiboMetric Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Plots)
   * [HTML report of RiboMetrics](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/HTML-report-of-RiboMetrics)
   * [Code tests](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Code-tests)
   * [Performance optimization](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Performance-optimization)
