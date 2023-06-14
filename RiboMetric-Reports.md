@@ -1,5 +1,5 @@
 Start date: 28/04  
-The goal of the tool, as discussed in [RiboMetrics Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetrics-Plots), is to perform quality assessments on Ribo-seq data. At the end, a report should be created in HTML (and other file formats such as pdf). This HTML report is created using the python module [Jinja2](https://palletsprojects.com/p/jinja/), which allows one to add loops, statements and variables into an HTML file.  
+The goal of the tool, as discussed in [RiboMetric Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Plots), is to perform quality assessments on Ribo-seq data. At the end, a report should be created in HTML (and other file formats such as pdf). This HTML report is created using the python module [Jinja2](https://palletsprojects.com/p/jinja/), which allows one to add loops, statements and variables into an HTML file.  
 * Creation of draft (28/04)  
 As early test for importing the plotly plots into HTML, I hard coded raw HTML into python with plots.
 * First template (28/04)  
