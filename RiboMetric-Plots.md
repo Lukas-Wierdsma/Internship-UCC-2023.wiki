@@ -1,5 +1,5 @@
 Start date: 27/04  
-After being introduced to the subject matter, the first task was creating plots in plots.py that could be used in the [RiboMetrics](https://github.com/JackCurragh/RiboMetrics) tool with the goal of having output similar to FastQC/MultiQC. The plots were generated using [plotly](https://plotly.com/python/). The modules for gathering the plot data were written separately in modules.py.  
+After being introduced to the subject matter, the first task was creating plots in plots.py that could be used in the [RiboMetric](https://github.com/JackCurragh/RiboMetric) tool with the goal of having output similar to FastQC/MultiQC. The plots were generated using [plotly](https://plotly.com/python/). The modules for gathering the plot data were written separately in modules.py.  
 A list of the modules/plots I wrote:
 * Read Length Distribution (27/04)  
 The first plot I made was a fairly easy one. The module for the data acquisition of this plot was already written by Jack (external supervisor), so it was as easy as inputting the data into a bar plot.
