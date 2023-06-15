@@ -3,7 +3,6 @@
   * [RiboMetric Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Plots)
   * [RiboMetric Reports](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Reports)
   * [Code tests](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Code-tests)
-  * [Performance optimization](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Performance-optimization)
-  * [File Parsing](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/File-Parsing)
+  * [File Parsing and Performance optimization](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/File-Parsing-and-Performance-Optimization)
   * [Documentation](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Documentation)
 * [Personal Development](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Personal-Development)
