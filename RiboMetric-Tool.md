@@ -1,8 +1,5 @@
-The main focus of my internship was developing the RiboMetric tool. The skeleton for the tool was made in advance, so it could run from the command line with some arguments and a file parser for BAM files. An example module was also prepared (read length distribution), the lay-out of which I could use as a blueprint for future functions. Some general updates for the tool can be found here, for more detailed notes, see the subtopics in the sidebar.
-
-* Started work on [RibosomeProfiler](https://github.com/JackCurragh/RibosomeProfiler) (27/04)
-  * Started work on [QC plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RibosomeProfiler-plots) (27/04)
-  * Started work on [(HTML) report](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/HTML-report-of-RibosomeProfiler) (28/04)
+Start date: 27/04
+The main focus of my internship was developing the RiboMetric tool. The skeleton for the tool was made in advance, so it could run from the command line with some arguments and a file parser for BAM files. An example module was also prepared (read length distribution), the lay-out of which I could use as a blueprint for future functions. Some general updates for the tool can be found here, for more detailed notes, see the subtopics in the sidebar.  
 
 * Code style guide PEP8 (02/05)  
 Starting from here, the code tries to follow PEP8 to make the code easier to parse for users and developers alike. This was first done using [black](https://pypi.org/project/black/) (an automation tool for PEP8 compliance), but after noticing that it sometimes makes things harder to read, it was done manually, using [flake8](https://flake8.pycqa.org/en/latest/) to check any style issues.
