@@ -1,3 +1,4 @@
+# [RiboMetric Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Plots)
 Start date: 27/04  
 After being introduced to the subject matter, the first task was creating plots in plots.py that could be used in the [RiboMetric](https://github.com/JackCurragh/RiboMetric) tool with the goal of having output similar to FastQC/MultiQC. The plots were generated using [plotly](https://plotly.com/python/). The modules for gathering the plot data were written separately in modules.py.  
 
