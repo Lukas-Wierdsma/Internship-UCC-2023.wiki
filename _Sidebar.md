@@ -1,4 +1,4 @@
-* [Introduction to RiboSeq](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Introduction-to-RiboSeq)
+* [Introduction to Ribo-Seq](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Introduction-to-Ribo-Seq)
 * [RiboMetric Tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Tool)
   * [RiboMetric Plots](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Plots)
   * [RiboMetric Reports](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Reports)
