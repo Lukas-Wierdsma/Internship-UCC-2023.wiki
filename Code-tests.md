@@ -1,3 +1,4 @@
+Start date: 02/05  
 An important part in handling changes to a larger project is knowing if everything still works or if your changes broke something. To this end, tests (using [pytest](https://docs.pytest.org/)) are crucial for controlling if everything in the project still works between push and pull requests. If it doesn't, the tests can provide a useful look into what went wrong and where. The only issue with tests is that they don't write themselves.
 
 * First basic test (02/05)  
