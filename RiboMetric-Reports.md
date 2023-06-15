@@ -18,3 +18,7 @@ Added a temporary logo with code that allows for quick swapping images.
 
 * General improvements to report, pdf report and json output (12/05 - 15/05)  
 Improved image sizing for HTML and PDF, added favicon to HTML, and created option for JSON output. This needed some extra tuning later as some of the results in the JSON output were too big, taking up way too much space (121MB). By removing this overabundance of data, the total file size got reduced to much around 50KB.  
+
+* CSV Metrics output (01/06)  
+The final output type is a CSV-file which only contains the metrics with their scores. This can be used down-stream to compare experiments.  
+
