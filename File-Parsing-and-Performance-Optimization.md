@@ -1,3 +1,4 @@
+Start Date: 19/05  
 From the start of the fifth week, my focus shifted to improving the performance (both on speed and memory usage), alongside continual improvements to the contents of the report. The tool could hardly run more than a couple of millions reads as the wait times increased drastically for full files, sometimes taking hours with extremely high memory usage depending on the BAM file. One of the functions that saw the most improvements and iterations was the file parsing, but other functions and general changes also marked significant improvements in the performance. Memory and speed were tested in a variety of ways, but mostly with [Memory Profiler](https://pypi.org/project/memory-profiler/). The plots on this page were also created with this package (Right click, open in new tab for a better view).
 
 * Pandas categories (22/05)  
