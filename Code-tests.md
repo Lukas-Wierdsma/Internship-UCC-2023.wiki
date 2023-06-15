@@ -8,3 +8,6 @@ Another simple test that controlled whether or not the plots were outputting HTM
 
 * Creating metagene and mRNA distribution tests and updating ligation bias test (16/05 - 17/05)  
 With changes to the existing ligation_bias_distribution module, some tests needed to be updated. Metagene profiling and mRNA distribution also got new tests.
+
+* Reworked sequence tests (30/05)  
+With changes to the way sequences are handled, these tests needed to be reworked along with the test data.
