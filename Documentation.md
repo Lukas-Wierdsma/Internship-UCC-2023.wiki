@@ -1,3 +1,4 @@
+# [Documentation](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Documentation)
 Start date: 30/05  
 A project isn't complete without documentation. If there's no docs, you can't tell someone to "rtfm", and no one has the time to dive into the code of a project just to see how it works. So, time to write some documentation! 
 
