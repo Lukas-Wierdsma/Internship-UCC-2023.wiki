@@ -22,3 +22,5 @@ Improved image sizing for HTML and PDF, added favicon to HTML, and created optio
 * CSV Metrics output (01/06)  
 The final output type is a CSV-file which only contains the metrics with their scores. This can be used down-stream to compare experiments.  
 
+* JSON input (09/06)  
+The JSON output, besides giving raw data that could be processed down-stream, also gives the option of creating reports based on previous runs. By adding some checks and arguments, JSON output can now be used as input with the option to use the default config or the config that was used when generating the JSON.
