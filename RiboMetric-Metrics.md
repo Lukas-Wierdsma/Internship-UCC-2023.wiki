@@ -1,3 +1,4 @@
+# [RiboMetric Metrics](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Metrics)
 Start date: 15/05  
 One of the main features of RiboMetric are the titular "Metrics"! The goal of these metrics is to provide a summary of the QC report and ease comparisons between different data sets.  
 
