@@ -38,8 +38,10 @@ Implemented a logoplot with WebLogo. This is a plot that shows the entropy of a 
 * Metagene heatmap (11/05)  
 A plot similar to the metagene profile but containing added information for the read length. The colour scale shows the amount of reads.  
 
-* Metagene gridplot (15/05)  
-Added option that allows for showing both the distance from start and stop codon in a grid plot for the metagene plots. Gives an easier overview without having to create 2 reports.  
+* General plot and modules improvements (15/05 - 19/05)  
+Added options to metagene plots and ligation bias to visualize both ends (start and stop codon for metagene, 5' & 3' for ligation bias) at the same time using subplots, added normalization to ligation bias using the background dinucleotide frequency of the reads, greatly increased nucleotide composition speed by replacing pandas operations with numpy operations and ligation bias (which now features negative values due to normalization) has negative values colored differently.
 
 * Ligation bias rework (16/05)  
 Added an extra step to the ligation bias so that it also calculates the global nucleotide groups and looks at the difference between the expected proportion and the observed proportion.  
+
+
