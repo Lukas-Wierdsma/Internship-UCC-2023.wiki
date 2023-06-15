@@ -1,3 +1,5 @@
+# [Personal Development](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Personal-development)
+
 Hi! This page is not really about the development of RiboMetric, but contains some personal developments (i.e. new coding skills) and a couple of noteworthy events that happened during my internship.
 
 #### Learning Outcomes:
