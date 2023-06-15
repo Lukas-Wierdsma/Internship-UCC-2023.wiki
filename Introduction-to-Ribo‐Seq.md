@@ -1,3 +1,4 @@
+# [Introduction to Ribo‐Seq](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/Introduction-to-Ribo%E2%80%90Seq)
 Date: 24/04 - 26/04  
 As introduction to the project, I needed to understand the basics of Ribosome sequencing and the existing tools for QC. To this end, I'd been given some papers outlining these subjects and a list of tools that could give me an idea of what measurements are important for Ribo-seq along with how this QC data could be visualized.
 
