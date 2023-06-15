@@ -42,3 +42,6 @@ After discussing and experimenting updates to file parsing with my supervisor I 
 Pysam parsing (10M reads)  | Oxbow parsing (10M reads) | Oxbow parsing (65M reads)
 :-------------------------:|:-------------------------:|:-------------------------:
 ![seperate_sequencing-10mil](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/assets/118811454/e4a2ce1e-163b-4c72-9ea1-2852a51215d5) | ![oxbow-10M-reads](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/assets/118811454/b0c72251-b858-40b3-983e-de3246ca634d) | ![dynamic-batch-p8](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/assets/118811454/2ebeff96-c99c-4eb3-9fd3-899d0c1ef8b1)
+
+* Server mode and dynamic batches (14/06 - 15/06)  
+Following some new ideas from the research seminar (13/06), a server mode was created that prioritizes speed over memory usage. Unfortunately, it proved to be significantly slower than the regular mode. Another speed-up attempt was made by making the batch_size (number of reads parsed per process) dynamically change depending on the provided threads. This ensures that only one group of processes need to be ran.
