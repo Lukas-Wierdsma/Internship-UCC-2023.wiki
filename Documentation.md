@@ -7,5 +7,8 @@ Before any official documentation started, docstrings (and sparse comments) were
 * Usage and results docs (30/05)  
 Created documentation for the usage of RiboMetric and the results.  
 
+* File parsing docs (01/06)  
+Added documentation for file parsing functions.
+
 * List for future objectives (13/06)  
 For the continuation of the project, I wrote [a list of objectives for the continuation of the project](https://docs.google.com/document/d/1rPx-NIQqHgMZd9oTp7VXs2DWYLYEpZ1JRC9SnmLlwek/edit?usp=sharing) with the help of my supervisor. 
