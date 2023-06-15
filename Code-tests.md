@@ -6,5 +6,5 @@ As an effort to learn the basics of pytest, I wrote a test that controlled the o
 * HTML output and nucleotide composition test (04/05)  
 Another simple test that controlled whether or not the plots were outputting HTML code for the HTML report. Also added a test that controlled the output from the nucleotide_composition module.  
 
-* Updating tests and preparing new ones (16/05)  
-With changes to the existing ligation_bias_distribution module, some tests needed to be updated. Along with updating old test work began on new tests such as a test controlling the metagene_profile output.  
+* Creating metagene and mRNA distribution tests and updating ligation bias test (16/05 - 17/05)  
+With changes to the existing ligation_bias_distribution module, some tests needed to be updated. Metagene profiling and mRNA distribution also got new tests.
