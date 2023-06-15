@@ -1,4 +1,14 @@
-...
+Hi! This page is not really about the development of RiboMetric, but contains some personal developments (i.e. new coding skills) and a couple of noteworthy events that happened during my internship.
+
+#### Learning Outcomes:
+
+* ..  
+..
+
+####  Events:
+
+* Laptop died (30/05)  
+In the morning, I noticed that my laptop casing was bulging somewhat. Having seen and heard about these sorts of things before, I had no choice but to open my laptop to find that, indeed, my laptop battery had swollen. Not wanting to be a fire hazard to those around me, I disposed of it. I tried replacing the battery, but sadly it seems that somewhere in the process I either broke something while opening my laptop and removing the battery, or the swollen battery had caused the motherboard of my laptop to bend. Whatever the case, I was now laptopless..
 
 * Presented for LAPTI (13/06)  
 To share what I managed to accomplish in my internship and explain to new lab members what RiboMetric is, I presented the methods I used and some concerns I had regarding the optimization of the tool. This opened some discussion on some possibilities for the tool such as a server mode that prioritizes speed over memory efficiency. All in all, it was a good opportunity to engage more deeply in a research seminar and to get some outsider input into the project.
