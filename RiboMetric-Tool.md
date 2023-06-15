@@ -1,3 +1,4 @@
+# [RiboMetric Tool](https://github.com/Lukas-Wierdsma/Internship-UCC-2023/wiki/RiboMetric-Tool)
 Start date: 27/04  
 The main focus of my internship was developing the RiboMetric tool. The skeleton for the tool was made in advance, so it could run from the command line with some arguments and a file parser for BAM files. An example module was also prepared (read length distribution), the lay-out of which I could use as a blueprint for future functions. Some general updates for the tool can be found here, for more detailed notes, see the subtopics in the sidebar.  
 
