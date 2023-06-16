@@ -46,3 +46,6 @@ Pysam parsing (10M reads)  | Oxbow parsing (10M reads) | Oxbow parsing (65M read
 
 * Server mode and dynamic batches (14/06 - 15/06)  
 Following some new ideas from the research seminar (13/06), a server mode was created that prioritizes speed over memory usage. Unfortunately, it proved to be significantly slower than the regular mode. Another speed-up attempt was made by making the batch_size (number of reads parsed per process) dynamically change depending on the provided threads. This ensures that only one group of processes need to be ran.
+
+* Multiprocessing prepare mode (08/06 & 16/06)  
+Preparing large annotation files (i.e. gencode v43 gff3) can take a long time (25min). A first attempt to speed this up didn't really amount to anything as I hadn't figured out what was going so slow (subsetting of information). A second attempt got closer, but more time was needed to finish the function.
